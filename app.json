@@ -25,6 +25,15 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow access to your photos so you can upload your profile picture.",
+          "cameraPermission": "Allow access to your camera so you can take a profile picture."
+        }
+      ]
+    ]
   }
 }
